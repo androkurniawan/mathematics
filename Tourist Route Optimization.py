@@ -73,14 +73,14 @@ for i in range(n):
 # CATEGORY
 # =========================
 beach = [5,6,7,8]
-cultural = [14,15,16,17]
 mall = [9,10,11,12,13]
+cultural = [14,15,16,17]
 others = [1,2,3,4,18,19]
 
 model += pulp.lpSum(y[i] for i in beach) == 2
 model += pulp.lpSum(y[i] for i in cultural) == 1
-model += pulp.lpSum(y[i] for i in mall) == 2
-model += pulp.lpSum(y[i] for i in others) == 6
+model += pulp.lpSum(y[i] for i in mall) == 3
+model += pulp.lpSum(y[i] for i in others) == 5
 
 # =========================
 # SOLVE
